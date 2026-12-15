@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SUPER JUMP ULTRA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="header">
+    <h1>⚡ SUPER JUMP ULTRA ⚡</h1>
+    <div class="hud">
+      <div class="badge">🪙 Ball: <span id="score">0</span></div>
+      <div class="badge">🏆 Rekord: <span id="highScore">0</span></div>
+      <div class="badge">❤️ Jonlar: <span id="lives">3</span></div>
+      <div class="badge">🔥 Daraja: <span id="level">1</span></div>
+    </div>
+  </div>
+
+  <div class="game-wrapper">
+    <canvas id="game" width="820" height="440"></canvas>
+    <div class="overlay" id="overlay">
+      <h2 id="overlayTitle">SUPER JUMP ULTRA</h2>
+      <p id="overlayDesc">Tangalarni yig'ing, qizil dushmanlarning ustiga sakrab ularni yo'q qiling va ko'k batutlardan balandga uching! (2 marta sakrash mumkin)</p>
+      <button class="btn-primary" id="startBtn">▶ O'yinni boshlash</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="dpad">
+      <button class="ctrl-btn" id="btnLeft">⬅</button>
+      <button class="ctrl-btn" id="btnRight">➡</button>
+    </div>
+    <button class="btn-reset" id="restartBtn">🔄 Qayta</button>
+    <button class="ctrl-btn ctrl-jump" id="btnJump">⬆ SAKRA</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
